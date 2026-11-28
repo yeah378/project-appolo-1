@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Letter For You ♡</title>
+<style>
+:root{--pink:#e99ab2;--deep:#a94f70;--soft:#fff1f5;--ink:#60434d;--cream:#fffaf6}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font-family:Georgia,"Trebuchet MS",serif;background-color:#fce5ec;background-image:radial-gradient(#fff8 1px,transparent 1px),linear-gradient(135deg,#f8d5e0,#fff0f4 55%,#f5d3df);background-size:18px 18px,cover;min-height:100vh}
+header{position:sticky;top:0;z-index:5;background:#fff5f0eF;border-bottom:1px solid #efc4d1;backdrop-filter:blur(10px);padding:13px 5%;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:25px;color:#d77f9c}.nav{display:flex;gap:18px;flex-wrap:wrap}.nav button{border:0;background:none;color:#92556b;font:inherit;cursor:pointer;padding:8px}.nav button:hover,.nav button.active{color:#c45f84;text-decoration:underline;text-underline-offset:6px}
+main{max-width:1050px;margin:35px auto;padding:0 18px}
+.hero{text-align:center;padding:25px 10px 18px}.eyebrow{letter-spacing:3px;text-transform:uppercase;color:#b66b85;font:12px Arial,sans-serif}.hero h1{font-size:clamp(42px,8vw,76px);color:#cb7895;margin:10px 0;text-shadow:2px 3px #fff}.hero p{font-size:17px}
+.card{max-width:760px;margin:18px auto;background:var(--cream);border:2px dashed #e8aabd;border-radius:22px;padding:clamp(22px,5vw,48px);box-shadow:0 12px 35px #9e557322;position:relative}
+.bow{text-align:center;font-size:45px;margin-top:-6px}.card h2{text-align:center;color:#c66f8d;font-size:34px;margin:4px 0 20px}
+.letter{font:17px/1.9 "Trebuchet MS",Arial,sans-serif;white-space:normal}.letter p{margin:0 0 15px}
+.sign{text-align:center;color:#c66f8d;font-size:21px;margin-top:24px}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:24px 0}
+.btn{border:0;border-radius:999px;padding:13px 22px;background:#df91aa;color:white;font-weight:bold;cursor:pointer;box-shadow:0 4px 0 #c97692;transition:.15s}.btn:hover{transform:translateY(-2px)}.btn.alt{background:#fff;border:1px solid #d98da6;color:#a95876;box-shadow:0 4px 0 #efd0da}
+.panel{display:none;max-width:760px;margin:18px auto;background:#fff9f7;border-radius:20px;padding:28px;text-align:center;border:1px solid #efc6d3}.panel.show{display:block}.panel h2{color:#c66f8d}
+.note{background:#fff0f4;border-radius:15px;padding:18px;margin:12px 0;font:16px/1.7 "Trebuchet MS",Arial,sans-serif}
+footer{text-align:center;padding:30px;color:#a66c80;font-size:13px}
+.heart{position:fixed;bottom:-30px;color:#e79ab2;opacity:.65;pointer-events:none;animation:float 8s linear infinite}
+@keyframes float{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:600px){header{align-items:flex-start;gap:8px}.nav{gap:4px}.nav button{font-size:13px;padding:7px 4px}.logo{font-size:21px}.letter{font-size:15px}.hero p{font-size:15px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">🎀</div>
+  <nav class="nav" aria-label="Navigasi">
+    <button class="active" onclick="showPage('home',this)">Home</button>
+    <button onclick="showPage('letter',this)">My Apology</button>
+    <button onclick="showPage('little',this)">A Little Note</button>
+  </nav>
+  <div style="color:#c97996;font-style:italic">for you ♡</div>
+</header>
+<main>
+  <section id="home">
+    <div class="hero">
+      <div class="eyebrow">a little something, made for you</div>
+      <h1>Hey, you. ♡</h1>
+      <p>Aku punya sesuatu yang ingin aku sampaikan.</p>
+      <div class="actions"><button class="btn" onclick="showPage('letter')">Open my letter ♡</button></div>
+    </div>
+    <div class="card" style="text-align:center">
+      <div class="bow">🎀</div>
+      <h2>A small reminder</h2>
+      <p class="letter">Kamu boleh baca ini kapan pun kamu siap. Aku nggak mau buru-buruin kamu.</p>
+      <div style="font-size:34px">♡　🌷　♡</div>
+    </div>
+  </section>
+
+  <section id="letter" style="display:none">
+    <div class="hero"><div class="eyebrow">from me, sincerely</div><h1>I'm Sorry ♡</h1><p>A letter I wanted you to read.</p></div>
+    <article class="card">
+      <div class="bow">🎀</div>
+      <h2>Maaf ya.</h2>
+      <div class="letter">
+        <p>Maaf ya, aku ga bermaksud. Aku cuman bales kamu karena kamu cie-cie-in aku, tapi aku gamau sama yang lain dan aku harap kamu bisa maafin aku. Sekali lagi, sorry ya.</p>
+        <p>Aku bener-bener nggak bermaksud bikin kamu merasa nggak nyaman atau sakit hati. Aku cuma balas kamu karena kamu suka cie-cie-in aku, bukan karena aku punya maksud apa-apa sama yang lain. Aku nggak mau sama orang lain, dan aku harap kamu ngerti itu.</p>
+        <p>Aku sadar mungkin sikapku bikin kamu salah paham atau kecewa. Aku nggak mau menganggap perasaan kamu sepele. Aku harap kamu masih mau maafin aku dan kasih aku kesempatan buat memperbaiki semuanya.</p>
+      </div>
+      <div class="sign">Sekali lagi, I'm really sorry ya. ♡<br>— Me ♡</div>
+      <div class="actions"><button class="btn alt" onclick="showPage('little')">Read one more thing</button></div>
+    </article>
+  </section>
+
+  <section id="little" style="display:none">
+    <div class="hero"><div class="eyebrow">one last little note</div><h1>Take your time ♡</h1><p>Aku nggak akan maksa kamu untuk langsung memaafkan aku.</p></div>
+    <div class="card" style="text-align:center">
+      <div class="bow">💗</div>
+      <h2>Can we be okay again?</h2>
+      <p class="letter">Aku cuma berharap kita bisa ngobrol baik-baik saat kamu sudah siap. Perasaan kamu penting, dan aku mau dengerin.</p>
+      <div class="actions">
+        <button class="btn" onclick="document.getElementById('response').style.display='block'">I read your letter ♡</button>
+        <button class="btn alt" onclick="alert('Nggak apa-apa. Take your time ya. ♡')">I need some time</button>
+      </div>
+      <div id="response" class="note" style="display:none">Thank you sudah mau baca sampai sini. ♡</div>
+    </div>
+  </section>
+</main>
+<footer>made with sincerity & a little pink ♡</footer>
+<script>
+function showPage(id,button){
+  ['home','letter','little'].forEach(x=>document.getElementById(x).style.display=x===id?'block':'none');
+  document.querySelectorAll('.nav button').forEach(x=>x.classList.remove('active'));
+  if(button)button.classList.add('active');
+  else document.querySelectorAll('.nav button').forEach(x=>{if((id==='home'&&x.textContent==='Home')||(id==='letter'&&x.textContent==='My Apology')||(id==='little'&&x.textContent==='A Little Note'))x.classList.add('active')});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+for(let i=0;i<9;i++){let h=document.createElement('div');h.className='heart';h.textContent='♡';h.style.left=(Math.random()*100)+'%';h.style.animationDelay=(Math.random()*8)+'s';h.style.fontSize=(15+Math.random()*20)+'px';document.body.appendChild(h)}
+</script>
+</body>
+</html>
